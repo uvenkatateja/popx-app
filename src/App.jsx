@@ -11,8 +11,8 @@ const App = () => {
   return (
     <AuthProvider>
       <BrowserRouter>
-        <div className="w-full h-screen bg-white md:bg-gray-100 flex items-center justify-center">
-          <div className="relative w-full h-full md:w-[390px] md:h-[844px] md:rounded-xl md:shadow-2xl bg-white overflow-hidden flex flex-col">
+        <div className="w-full h-screen bg-white md:bg-gray-100 flex items-center justify-center md:py-6">
+          <div className="relative w-full h-full md:w-[390px] md:h-[844px] md:max-h-full md:rounded-xl md:shadow-2xl bg-white overflow-hidden flex flex-col">
             <Routes>
               <Route path={ROUTES.HOME} element={<WelcomePage />} />
               <Route path={ROUTES.LOGIN} element={<LoginPage />} />
